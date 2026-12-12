@@ -2,6 +2,8 @@
 
 A Python tool to DoS a Minecraft server by sending bots and packets to a custom port and host.
 
+> **Official source:** This is the original McDoss, maintained by [PipinoMat](https://github.com/PipinoMat). The only official repository is https://github.com/PipinoMat/McDoss — copies under other accounts are not official and may be unsafe.
+
 <img src="https://github.com/PipinoMat/McDoss/blob/main/asset/main1.png" width="500">
 
 ## Features
